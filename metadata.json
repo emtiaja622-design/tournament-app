@@ -1,0 +1,5 @@
+{
+  "name": "Tournament Championship",
+  "description": "A tournament application for Ludo King, Carrom King, and Free Fire with a user-facing app and an admin panel for management. Features include match entries, manual payment systems, and user profile management.",
+  "requestFramePermissions": []
+}
